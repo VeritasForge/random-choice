@@ -29,3 +29,7 @@ npm-debug.log*
 # 지우면 just deploy를 돌릴 때마다 다시 생기므로 그대로 둔다.
 .vercel
 .env*
+
+# .claude
+.claude/worktrees
+.claude/settings.local.json
